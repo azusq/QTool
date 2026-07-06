@@ -1,0 +1,42 @@
+{
+  "campaigns": [
+    {
+      "id": "fengdao",
+      "name": "丰岛海战",
+      "date": "1894-07-25",
+      "difficulty": 1,
+      "sea": "朝鲜半岛西海岸 丰岛海域",
+      "background": "光绪二十年六月二十三日（1894年7月25日），日军联合舰队第一游击队于朝鲜牙山湾外丰岛海域，不宣而战，突袭北洋水师济远、广乙两舰及运兵船高升号、饷船操江号。此役标志着甲午战争全面爆发，是日本蓄谋挑起的侵华第一战。",
+      "playerShipId": "jiyuan",
+      "enemyShipIds": ["yoshino", "naniwa", "akitsushima"],
+      "victory": { "type": "survive_time", "time": 90 },
+      "historicalResult": "历史上济远舰管带方伯谦以一敌三力战，击伤吉野后退回威海卫；高升号被浪速击沉，千余清军殉难；广乙重创后搁浅焚毁。此战虽未全胜，但济远成功脱身保存了实力。"
+    },
+    {
+      "id": "huanghai",
+      "name": "黄海海战",
+      "date": "1894-09-17",
+      "difficulty": 2,
+      "sea": "鸭绿江口 大东沟海域",
+      "background": "光绪二十年八月十八日（1894年9月17日），北洋水师主力护航陆军至鸭绿江口大东沟，返航时于黄海大东沟海域与日本联合舰队主力遭遇，爆发甲午战争规模最大的海战。双方各十二舰交锋逾五小时，北洋水师致远、经远等四舰沉没，但定远、镇远力战不沉，重创日舰松岛。",
+      "playerShipId": "zhiyuan",
+      "allyShipIds": ["dingyuan", "jingyuan_b"],
+      "enemyShipIds": ["yoshino", "naniwa", "matsushima", "akitsushima"],
+      "victory": { "type": "destroy_target", "target": "matsushima" },
+      "historicalResult": "历史上致远舰管带邓世昌在弹尽之际下令撞击吉野，途中中鱼雷沉没，全舰246人壮烈殉国，邓世昌落水后拒救殉国。经远管带林永升中弹阵亡，舰亦沉没。北洋虽失四舰，但定远、镇远坚守不退，松岛被定远一炮命中险些沉没。此战后北洋水师退守威海卫，制海权尽失。"
+    },
+    {
+      "id": "weihaiwei",
+      "name": "威海卫之战",
+      "date": "1895-01-20",
+      "difficulty": 3,
+      "sea": "山东威海卫 刘公岛海域",
+      "background": "光绪二十年腊月（1895年1月），日军海陆夹击北洋水师最后的基地威海卫。联合舰队以鱼雷艇队夜袭港内，定远中雷重伤。提督丁汝昌在陆路失守、援军无望、突围不得的绝境下，于2月12日服毒自尽殉国，时年59岁。2月17日，残存舰船被日军俘获，北洋水师全军覆没。",
+      "playerShipId": "dingyuan",
+      "allyShipIds": ["zhenyuan", "laiyuan"],
+      "enemyShipIds": ["yoshino", "naniwa", "takachiho", "matsushima", "hashidate"],
+      "victory": { "type": "destroy_all" },
+      "historicalResult": "历史上威海卫之战是北洋水师的终局。定远中鱼雷后自沉以免资敌，镇远被俘后编入日本舰队。提督丁汝昌、刘步蟾、林泰曾等将领相继殉国。李鸿章经营近二十年的北洋海军全军覆没，甲午战败成定局，遂有《马关条约》之辱。"
+    }
+  ]
+}

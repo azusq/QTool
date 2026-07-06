@@ -1,0 +1,237 @@
+{
+  "ships": [
+    {
+      "id": "dingyuan",
+      "name": "定远",
+      "faction": "beiyang",
+      "class": "装甲舰（铁甲舰）",
+      "maxHp": 1000,
+      "speed": 95,
+      "turnSpeed": 0.7,
+      "size": { "w": 70, "h": 24 },
+      "color": "#3a5a7a",
+      "displacement": 7355,
+      "commissioned": 1885,
+      "historicalNote": "北洋水师旗舰，与镇远同为当时亚洲最大铁甲舰。黄海海战中中弹数百仍不沉，1895 年威海卫被日军鱼雷击伤后自沉。",
+      "weapons": [
+        { "type": "main", "position": { "x": 0, "y": 0 }, "cooldown": 2.2, "damage": 60, "projectileSpeed": 520, "range": 720, "spread": 0.03 },
+        { "type": "secondary", "position": { "x": -20, "y": 0 }, "cooldown": 0.9, "damage": 18, "projectileSpeed": 560, "range": 480, "spread": 0.06 },
+        { "type": "secondary", "position": { "x": 20, "y": 0 }, "cooldown": 0.9, "damage": 18, "projectileSpeed": 560, "range": 480, "spread": 0.06 },
+        { "type": "torpedo", "position": { "x": 30, "y": 0 }, "cooldown": 7, "damage": 140, "projectileSpeed": 280, "range": 420, "spread": 0 }
+      ]
+    },
+    {
+      "id": "zhiyuan",
+      "name": "致远",
+      "faction": "beiyang",
+      "class": "穹甲巡洋舰",
+      "maxHp": 560,
+      "speed": 150,
+      "turnSpeed": 1.1,
+      "size": { "w": 54, "h": 18 },
+      "color": "#4a6d8a",
+      "displacement": 2300,
+      "commissioned": 1887,
+      "historicalNote": "管带邓世昌。黄海海战中弹尽后，邓世昌下令撞击日舰吉野，途中中鱼雷沉没，全舰 246 人壮烈殉国。",
+      "weapons": [
+        { "type": "main", "position": { "x": 0, "y": 0 }, "cooldown": 1.6, "damage": 38, "projectileSpeed": 540, "range": 620, "spread": 0.04 },
+        { "type": "secondary", "position": { "x": -16, "y": 0 }, "cooldown": 0.7, "damage": 12, "projectileSpeed": 580, "range": 440, "spread": 0.07 },
+        { "type": "secondary", "position": { "x": 16, "y": 0 }, "cooldown": 0.7, "damage": 12, "projectileSpeed": 580, "range": 440, "spread": 0.07 },
+        { "type": "torpedo", "position": { "x": 24, "y": 0 }, "cooldown": 6, "damage": 120, "projectileSpeed": 300, "range": 400, "spread": 0 }
+      ]
+    },
+    {
+      "id": "jingyuan_b",
+      "name": "经远",
+      "faction": "beiyang",
+      "class": "装甲巡洋舰",
+      "maxHp": 620,
+      "speed": 130,
+      "turnSpeed": 1.0,
+      "size": { "w": 56, "h": 19 },
+      "color": "#3f6080",
+      "displacement": 2900,
+      "commissioned": 1887,
+      "historicalNote": "管带林永升。黄海海战中遭日舰围攻击沉，林永升中弹阵亡，全舰官兵大部殉难。",
+      "weapons": [
+        { "type": "main", "position": { "x": 0, "y": 0 }, "cooldown": 1.8, "damage": 42, "projectileSpeed": 530, "range": 600, "spread": 0.04 },
+        { "type": "secondary", "position": { "x": -18, "y": 0 }, "cooldown": 0.8, "damage": 14, "projectileSpeed": 570, "range": 460, "spread": 0.06 },
+        { "type": "secondary", "position": { "x": 18, "y": 0 }, "cooldown": 0.8, "damage": 14, "projectileSpeed": 570, "range": 460, "spread": 0.06 }
+      ]
+    },
+    {
+      "id": "jiyuan",
+      "name": "济远",
+      "faction": "beiyang",
+      "class": "穹甲巡洋舰",
+      "maxHp": 480,
+      "speed": 140,
+      "turnSpeed": 1.05,
+      "size": { "w": 50, "h": 17 },
+      "color": "#45698a",
+      "displacement": 2355,
+      "commissioned": 1885,
+      "historicalNote": "丰岛海战中遭日舰吉野、浪速突袭，以一敌三力战脱身，是甲午首战。",
+      "weapons": [
+        { "type": "main", "position": { "x": 0, "y": 0 }, "cooldown": 1.7, "damage": 34, "projectileSpeed": 540, "range": 580, "spread": 0.04 },
+        { "type": "secondary", "position": { "x": -15, "y": 0 }, "cooldown": 0.75, "damage": 11, "projectileSpeed": 575, "range": 440, "spread": 0.07 },
+        { "type": "secondary", "position": { "x": 15, "y": 0 }, "cooldown": 0.75, "damage": 11, "projectileSpeed": 575, "range": 440, "spread": 0.07 }
+      ]
+    },
+    {
+      "id": "laiyuan",
+      "name": "来远",
+      "faction": "beiyang",
+      "class": "装甲巡洋舰",
+      "maxHp": 600,
+      "speed": 128,
+      "turnSpeed": 1.0,
+      "size": { "w": 55, "h": 19 },
+      "color": "#3a5d7c",
+      "displacement": 2900,
+      "commissioned": 1887,
+      "historicalNote": "经远姊妹舰。黄海海战中中弹起火，险些沉没，后于威海卫被日军鱼雷击沉。",
+      "weapons": [
+        { "type": "main", "position": { "x": 0, "y": 0 }, "cooldown": 1.8, "damage": 40, "projectileSpeed": 530, "range": 600, "spread": 0.04 },
+        { "type": "secondary", "position": { "x": -18, "y": 0 }, "cooldown": 0.8, "damage": 14, "projectileSpeed": 570, "range": 460, "spread": 0.06 },
+        { "type": "secondary", "position": { "x": 18, "y": 0 }, "cooldown": 0.8, "damage": 14, "projectileSpeed": 570, "range": 460, "spread": 0.06 }
+      ]
+    },
+    {
+      "id": "zhenyuan",
+      "name": "镇远",
+      "faction": "beiyang",
+      "class": "装甲舰（铁甲舰）",
+      "maxHp": 980,
+      "speed": 93,
+      "turnSpeed": 0.7,
+      "size": { "w": 70, "h": 24 },
+      "color": "#35557a",
+      "displacement": 7355,
+      "commissioned": 1885,
+      "historicalNote": "定远姊妹舰，同为北洋主力。黄海海战与定远并肩力战不沉，后于威海卫被俘。",
+      "weapons": [
+        { "type": "main", "position": { "x": 0, "y": 0 }, "cooldown": 2.2, "damage": 58, "projectileSpeed": 520, "range": 720, "spread": 0.03 },
+        { "type": "secondary", "position": { "x": -20, "y": 0 }, "cooldown": 0.9, "damage": 18, "projectileSpeed": 560, "range": 480, "spread": 0.06 },
+        { "type": "secondary", "position": { "x": 20, "y": 0 }, "cooldown": 0.9, "damage": 18, "projectileSpeed": 560, "range": 480, "spread": 0.06 }
+      ]
+    },
+
+    {
+      "id": "yoshino",
+      "name": "吉野",
+      "faction": "japanese",
+      "class": "防护巡洋舰",
+      "maxHp": 520,
+      "speed": 175,
+      "turnSpeed": 1.25,
+      "size": { "w": 56, "h": 17 },
+      "color": "#8b2820",
+      "displacement": 4216,
+      "commissioned": 1893,
+      "historicalNote": "当时世界最快巡洋舰之一，速射炮火力凶猛。黄海海战中是北洋水师最大威胁，致远曾试图撞之未果。",
+      "weapons": [
+        { "type": "main", "position": { "x": 0, "y": 0 }, "cooldown": 1.0, "damage": 26, "projectileSpeed": 600, "range": 620, "spread": 0.05 },
+        { "type": "secondary", "position": { "x": -16, "y": 0 }, "cooldown": 0.45, "damage": 9, "projectileSpeed": 620, "range": 480, "spread": 0.08 },
+        { "type": "secondary", "position": { "x": 16, "y": 0 }, "cooldown": 0.45, "damage": 9, "projectileSpeed": 620, "range": 480, "spread": 0.08 },
+        { "type": "torpedo", "position": { "x": 24, "y": 0 }, "cooldown": 8, "damage": 130, "projectileSpeed": 300, "range": 420, "spread": 0 }
+      ]
+    },
+    {
+      "id": "naniwa",
+      "name": "浪速",
+      "faction": "japanese",
+      "class": "防护巡洋舰",
+      "maxHp": 560,
+      "speed": 165,
+      "turnSpeed": 1.2,
+      "size": { "w": 54, "h": 18 },
+      "color": "#a02b22",
+      "displacement": 3700,
+      "commissioned": 1886,
+      "historicalNote": "舰长东乡平八郎。丰岛海战中击沉清军运兵船高升号，致千余清军殉难。后任日舰主力。",
+      "weapons": [
+        { "type": "main", "position": { "x": 0, "y": 0 }, "cooldown": 1.3, "damage": 30, "projectileSpeed": 580, "range": 600, "spread": 0.05 },
+        { "type": "secondary", "position": { "x": -16, "y": 0 }, "cooldown": 0.55, "damage": 10, "projectileSpeed": 600, "range": 460, "spread": 0.08 },
+        { "type": "secondary", "position": { "x": 16, "y": 0 }, "cooldown": 0.55, "damage": 10, "projectileSpeed": 600, "range": 460, "spread": 0.08 },
+        { "type": "torpedo", "position": { "x": 24, "y": 0 }, "cooldown": 8, "damage": 125, "projectileSpeed": 300, "range": 420, "spread": 0 }
+      ]
+    },
+    {
+      "id": "akitsushima",
+      "name": "秋津洲",
+      "faction": "japanese",
+      "class": "防护巡洋舰",
+      "maxHp": 480,
+      "speed": 160,
+      "turnSpeed": 1.2,
+      "size": { "w": 52, "h": 17 },
+      "color": "#9c2a20",
+      "displacement": 3100,
+      "commissioned": 1894,
+      "historicalNote": "日本自建巡洋舰，速射炮火力强，参与丰岛与黄海海战。",
+      "weapons": [
+        { "type": "main", "position": { "x": 0, "y": 0 }, "cooldown": 1.2, "damage": 24, "projectileSpeed": 590, "range": 580, "spread": 0.05 },
+        { "type": "secondary", "position": { "x": -15, "y": 0 }, "cooldown": 0.5, "damage": 9, "projectileSpeed": 610, "range": 460, "spread": 0.08 },
+        { "type": "secondary", "position": { "x": 15, "y": 0 }, "cooldown": 0.5, "damage": 9, "projectileSpeed": 610, "range": 460, "spread": 0.08 }
+      ]
+    },
+    {
+      "id": "matsushima",
+      "name": "松岛",
+      "faction": "japanese",
+      "class": "海防舰（联合舰队旗舰）",
+      "maxHp": 720,
+      "speed": 130,
+      "turnSpeed": 0.95,
+      "size": { "w": 60, "h": 20 },
+      "color": "#7a2018",
+      "displacement": 4278,
+      "commissioned": 1891,
+      "historicalNote": "联合舰队旗舰，司令伊东祐亨座舰。以法国造 320mm 巨炮为旗舰象征，黄海海战中被定远炮弹击中险沉。",
+      "weapons": [
+        { "type": "main", "position": { "x": 0, "y": 0 }, "cooldown": 2.0, "damage": 50, "projectileSpeed": 510, "range": 700, "spread": 0.04 },
+        { "type": "secondary", "position": { "x": -18, "y": 0 }, "cooldown": 0.5, "damage": 9, "projectileSpeed": 620, "range": 460, "spread": 0.08 },
+        { "type": "secondary", "position": { "x": 18, "y": 0 }, "cooldown": 0.5, "damage": 9, "projectileSpeed": 620, "range": 460, "spread": 0.08 }
+      ]
+    },
+    {
+      "id": "takachiho",
+      "name": "高千穗",
+      "faction": "japanese",
+      "class": "防护巡洋舰",
+      "maxHp": 560,
+      "speed": 165,
+      "turnSpeed": 1.2,
+      "size": { "w": 54, "h": 18 },
+      "color": "#a82d24",
+      "displacement": 3700,
+      "commissioned": 1886,
+      "historicalNote": "浪速姊妹舰，与浪速同编第一游击队，丰岛、黄海海战均参与。",
+      "weapons": [
+        { "type": "main", "position": { "x": 0, "y": 0 }, "cooldown": 1.3, "damage": 30, "projectileSpeed": 580, "range": 600, "spread": 0.05 },
+        { "type": "secondary", "position": { "x": -16, "y": 0 }, "cooldown": 0.55, "damage": 10, "projectileSpeed": 600, "range": 460, "spread": 0.08 },
+        { "type": "secondary", "position": { "x": 16, "y": 0 }, "cooldown": 0.55, "damage": 10, "projectileSpeed": 600, "range": 460, "spread": 0.08 }
+      ]
+    },
+    {
+      "id": "hashidate",
+      "name": "桥立",
+      "faction": "japanese",
+      "class": "海防舰",
+      "maxHp": 700,
+      "speed": 128,
+      "turnSpeed": 0.95,
+      "size": { "w": 58, "h": 20 },
+      "color": "#6e1e16",
+      "displacement": 4278,
+      "commissioned": 1894,
+      "historicalNote": "松岛级三舰之一，与松岛、严岛合称「三景舰」，专为对付定远、镇远而造。",
+      "weapons": [
+        { "type": "main", "position": { "x": 0, "y": 0 }, "cooldown": 2.0, "damage": 48, "projectileSpeed": 510, "range": 700, "spread": 0.04 },
+        { "type": "secondary", "position": { "x": -18, "y": 0 }, "cooldown": 0.5, "damage": 9, "projectileSpeed": 620, "range": 460, "spread": 0.08 },
+        { "type": "secondary", "position": { "x": 18, "y": 0 }, "cooldown": 0.5, "damage": 9, "projectileSpeed": 620, "range": 460, "spread": 0.08 }
+      ]
+    }
+  ]
+}
